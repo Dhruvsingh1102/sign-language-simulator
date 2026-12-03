@@ -24,13 +24,14 @@ def page_setup():
         height: 0%;
         }
 
-        /* add logo in navbar */
-        [data-testid="stSidebar"] {
-            background-image: url(https://i.imgur.com/eelyBU4.png);
-            background-repeat: no-repeat;
-            padding-top: 50px;
-            background-position: 50px 50px;
-            background-size: 200px 70px; /* or specify the size you want */
+        /* add title in navbar */
+        [data-testid="stSidebar"]::before {
+            content: "🤟 Sign Language Simulator";
+            display: block;
+            padding: 1.25rem 1.25rem 0.25rem;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #2DD4BF;
         }
 
         /* placing log out button */
@@ -113,7 +114,7 @@ def page_with_webcam_video() :
             position: absolute; 
             left: 6%;
             bottom: -7%;;
-            color: #683aff;
+            color: #0D9488;
             font-size:150px;
             z-index: 2;
             transform:scaleX(-1);
@@ -134,7 +135,7 @@ def page_with_webcam_video() :
 
         .letterToFind {
         font-size: 190px;
-        color: #ffe090;
+        color: #2DD4BF;
         max-height: 20rem;
         text-align : center;
         }
@@ -147,23 +148,24 @@ def page_with_webcam_video() :
         .progress-container {
         width: 100%;
         height: 2rem; 
-        background-color: #683aff;
+        background-color: #1E293B;
+        border: 1px solid #0D9488;
         border-radius: 5rem;
         position: relative;
         }
 
         .progress-bar {
-        background-color: #ffe090; 
+        background: linear-gradient(90deg, #0D9488 0%, #2DD4BF 100%); 
         height: 100%;
         border-radius: 5rem;
         width: 0;
         transition: width 0.3s ease-in-out;
         text-align: center;
-        color: #683aff;
+        color: #0F172A;
         font-size: 20px;
         font-weight: bold;
         line-height: 2rem;
-        box-shadow: 10px 0 5px rgba(0, 0, 0, 0.2); /* Adjust values as needed */
+        box-shadow: 0 0 12px rgba(45, 212, 191, 0.35);
         }
 
         /* quiz question */
@@ -206,7 +208,7 @@ text-decoration: none;
   border-right:2px solid #f0f0f0;
 }
 .welcome-content{
-  color: #ffe090;
+  color: #2DD4BF;
   font-size: 18px;
   font-weight: 400;
   line-height: normal;
@@ -247,18 +249,12 @@ def letterprogress():
   padding: 15px;
 }
 .course-container.letter{
-  background-color: #369fff;
-  box-shadow: 0px 1px 30px 0px rgba(54, 159, 255, 0.4);
-  background-image: url('https://freepngimg.com/save/130272-a-letter-download-hq/512x512');
-  background-position: 90%;
-  background-repeat: no-repeat;
+  background: linear-gradient(135deg, #0D9488 0%, #0369A1 100%);
+  box-shadow: 0px 4px 24px rgba(13, 148, 136, 0.35);
 }
 .course-container.words{
-  background-color: #ff993a;
-  box-shadow: 0px 1px 30px 0px rgba(255, 153, 58, 0.4);
-  background-image: url('images/train.png');
-  background-position: 90%;
-  background-repeat: no-repeat;
+  background: linear-gradient(135deg, #0284C7 0%, #4F46E5 100%);
+  box-shadow: 0px 4px 24px rgba(2, 132, 199, 0.35);
 }
 
 .my_course_details .circle{

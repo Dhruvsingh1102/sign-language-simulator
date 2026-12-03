@@ -47,8 +47,8 @@ def detected_word(WORD, detected_index):
     for i, letter in enumerate(WORD):
         # Check if the current letter index is less than or equal to the detected index
         if i <= detected_index:
-            # If yes, add the letter in green color
-            markdown_str += f'<span style="color:#ffe090;">{letter}</span>'
+            # If yes, add the letter in accent teal color
+            markdown_str += f'<span style="color:#2DD4BF;">{letter}</span>'
         else:
             # If no, add the letter in white color
             markdown_str += f'<span style="color:white;">{letter}</span>'
